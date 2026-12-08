@@ -1,21 +1,20 @@
-<h1 align="center">KygekPingTPS</h1>
+# KygekPingTPS
 
-<p align="center">
-<a href="https://github.com/thebigcrafter/KygekPingTPS/releases"><img src="https://img.shields.io/github/downloads/thebigcrafter/KygekPingTPS/total?style=for-the-badge" alt="GitHub downloads" /></a>
-<a href="https://github.com/thebigcrafter/KygekPingTPS/blob/main/LICENSE"><img src="https://img.shields.io/github/license/thebigcrafter/KygekPingTPS?style=for-the-badge" alt="license" /></a>
-<a href="https://discord.gg/PykBfE2TZ9"><img src="https://img.shields.io/discord/1087729577004122112?color=7289DA&label=discord&logo=discord&style=for-the-badge" alt="discord" /></a>
-</p>
+[![Build](https://github.com/thebigcrafter/KygekPingTPS/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thebigcrafter/KygekPingTPS/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/thebigcrafter/KygekPingTPS)](https://github.com/thebigcrafter/KygekPingTPS/releases)
+[![Downloads](https://img.shields.io/github/downloads/thebigcrafter/KygekPingTPS/total)](https://github.com/thebigcrafter/KygekPingTPS/releases)
+[![License](https://img.shields.io/github/license/thebigcrafter/KygekPingTPS)](LICENSE)
+[![Discord](https://img.shields.io/discord/1087729577004122112?label=Discord&color=5865F2&logo=discord)](https://discord.gg/PykBfE2TZ9)
+
+## Requirements
+
+- PHP 8.4.
+- Axolotl-PM API 5.0.0 minimum, with compatibility checked through PocketMine-MP release 5.52.0.
+- [Hydrogen](https://github.com/thebigcrafter/Hydrogen) is used for the update-check and configuration-maintenance helpers declared by the Poggit manifest.
 
 # 📖 About
 
 A plugin for Axolotl-PM (PocketMine-MP API 5) to check the server TPS and player ping. It provides commands for checking the server TPS and the network latency of yourself or another online player.
-
-# ✅ Requirements
-
-- Axolotl-PM API 5.0.0 or a compatible API 5 release.
-- [Hydrogen](https://github.com/thebigcrafter/Hydrogen) is used for the update-check and configuration-maintenance helpers declared by the Poggit manifest.
-
-The plugin checks TPS through the server API and reads player ping from the active network session. The `/ping` command can be used by the console with a player name; a player can query their own ping or another online player when the command permission allows it. The `/tps` command is available to command senders with its permission.
 
 # 🧩 Features
 
